@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import PyPDF2\")",
+      "Bash(python -c \"import pypdf\")",
+      "Bash(python -c \"import fitz\")",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(mvn:*)",
+      "Bash(MAVEN_OPTS=\"-Xmx256m\" mvn -q compile 2>&1)",
+      "Bash(java -cp target/classes com.wisssin.prefixsum.PrefixSumRangeQuery)",
+      "Bash(java -cp target/classes com.wisssin.prefixsum.RangeUpdateDifferenceArray)",
+      "Bash(java -cp target/classes com.wisssin.prefixsum.LeftMaxRightMaxArray)",
+      "Bash(java -cp target/classes com.wisssin.prefixsum.CountEqualCharPairs)",
+      "Bash(java -cp target/classes com.wisssin.prefixsum.SmallestSubarrayWithMinMax)",
+      "Bash(java -cp target/classes com.wisssin.CardThreadSequencer)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
